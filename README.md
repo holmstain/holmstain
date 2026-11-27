@@ -13,5 +13,5 @@ Junior DevOps Engineer & Software Developer. Passionate about automation, cloud 
 ### 📫 How to Reach Me
 
 * **Email:** holmstain@gmail.com
-* **Portfolio:**: https://holmstain.com
+* **Portfolio:** https://holmstain.com
 * **Discord:** https://discord.gg/JhSAUgXhsa & "holmstain"
